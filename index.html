@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Peta Cuan: Perencana Investasi Pribadi</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f2f6f7;--cd:#fff;--tx:#10222e;--mu:#5a6c77;--bd:#d9e3e7;--g:#0f766e;--gs:#d5efeb;--o:#c2570c;--os:#fde8d4;--r:#b42318;--b:#1d4ed8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a21;--cd:#15262f;--tx:#e6eff2;--mu:#93a9b3;--bd:#27404c;--g:#4fd1c5;--gs:#123a38;--o:#fb9a55;--os:#3e2512;--r:#f97066;--b:#7aa2ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1a21;--cd:#15262f;--tx:#e6eff2;--mu:#93a9b3;--bd:#27404c;--g:#4fd1c5;--gs:#123a38;--o:#fb9a55;--os:#3e2512;--r:#f97066;--b:#7aa2ff;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.55 "Plus Jakarta Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--cd);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--cd);border-bottom:1px solid var(--bd);padding:10px 16px 0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:980px;margin:0 auto}
+h1{font-size:20px;font-weight:800;margin:0;letter-spacing:-.02em}
+h1 small{display:block;font-size:12px;font-weight:400;color:var(--mu);letter-spacing:0}
+.seg{display:inline-flex;border:1px solid var(--bd);border-radius:999px;padding:3px;background:var(--bg)}
+.seg button{border:0;background:none;color:var(--mu);padding:6px 14px;border-radius:999px;font:600 13px inherit;font-family:inherit;cursor:pointer}
+.seg button.on{background:var(--g);color:#fff}
+:root[data-theme="dark"] .seg button.on,:root:not([data-theme="light"]) .seg button.on{color:#06201d}
+nav{display:flex;gap:4px;overflow-x:auto;max-width:980px;margin:6px auto 0}
+nav button{border:0;background:none;color:var(--mu);padding:10px 14px;font:600 14px inherit;font-family:inherit;cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
+nav button.on{color:var(--tx);border-color:var(--g)}
+main{max-width:980px;margin:0 auto;padding:18px 16px 60px}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:14px}
+.card h2{font-size:17px;margin:0 0 4px;font-weight:800}
+.card h3{font-size:14px;margin:14px 0 6px}
+.mu{color:var(--mu);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.hero{background:var(--g);color:#fff;border-radius:16px;padding:22px;margin-bottom:14px}
+:root[data-theme="dark"] .hero,:root:not([data-theme="light"]) .hero{color:#06201d}
+.hero h2{font-size:26px;margin:0 0 6px;font-weight:800;letter-spacing:-.02em}
+.hero p{margin:0;max-width:560px;opacity:.92}
+label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+input[type=number],select{width:100%;padding:9px 10px;border:1px solid var(--bd);border-radius:9px;background:var(--bg);color:var(--tx);font:inherit}
+input[type=range]{width:100%;accent-color:var(--g)}
+button.b{background:var(--g);color:#fff;border:0;padding:9px 14px;border-radius:9px;font:600 13px inherit;font-family:inherit;cursor:pointer}
+:root[data-theme="dark"] button.b,:root:not([data-theme="light"]) button.b{color:#06201d}
+button.b.s{background:var(--bg);color:var(--tx);border:1px solid var(--bd)}
+:focus-visible{outline:2px solid var(--b);outline-offset:2px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--bd);vertical-align:middle}
+.wrap{overflow-x:auto}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600}
+.t{background:var(--gs);color:var(--g)}.k{background:var(--os);color:var(--o)}
+.bar{height:10px;border-radius:6px;background:var(--bd);overflow:hidden}.bar i{display:block;height:100%;background:var(--g)}
+.stack{display:flex;height:16px;border-radius:8px;overflow:hidden}
+.big{font-size:24px;font-weight:800;letter-spacing:-.02em}
+.warn{background:var(--os);color:var(--o);border-radius:9px;padding:9px 12px;font-size:13px;margin:8px 0}
+.ok{background:var(--gs);color:var(--g);border-radius:9px;padding:9px 12px;font-size:13px;margin:8px 0}
+.q label{font-weight:400;margin:4px 0;display:flex;gap:8px;align-items:center}
+.lv{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--bd)}
+.lv:last-child{border:0}
+.disc{font-size:12px;color:var(--mu);margin-top:20px;border-top:1px solid var(--bd);padding-top:12px}
+svg{max-width:100%;height:auto}
+@media print{header,nav,.np{display:none}}
+</style></head><body>
+<header><div class="top"><h1>Peta Cuan<small>Perencana investasi pribadi</small></h1>
+<div class="seg" role="group" aria-label="Pilih jalur"><button id="m-tumbuh" class="on" onclick="setMode('tumbuh')">Tumbuh (jangka panjang)</button><button id="m-gesit" onclick="setMode('gesit')">Gesit (jangka pendek)</button></div></div>
+<nav id="nav"></nav></header>
+<main id="view"></main>
+<script>
+const $=s=>document.querySelector(s);
+const rp=n=>"Rp"+Math.round(n).toLocaleString("id-ID");
+const rs=n=>Math.abs(n)>=1e9?"Rp"+(n/1e9).toFixed(2).replace(".",",")+" M":Math.abs(n)>=1e6?"Rp"+(n/1e6).toFixed(1).replace(".",",")+" jt":rp(n);
+const A=[{n:"Pasar uang / dana darurat",r:4.5,v:1,c:"#4fa3a5",j:"Tinggi",g:1},{n:"SBN / obligasi",r:6.5,v:3.5,c:"#2563eb",j:"Sedang"},{n:"Emas",r:7,v:14,c:"#d9a21b",j:"Tinggi"},{n:"Reksa dana indeks saham",r:10,v:18,c:"#0f766e",j:"Sedang"},{n:"Saham pilihan",r:12,v:28,c:"#c2570c",j:"Tinggi",g:1}];
+const P=[[35,40,15,8,2],[20,25,15,30,10],[10,10,10,45,25]],PN=["Konservatif","Moderat","Agresif"];
+const SHOCK={"Krisis 2008":[0,-5,5,-45,-50],"Pandemi 2020":[0,-3,8,-28,-30],"Inflasi dan bunga naik":[0,-8,4,-12,-15]};
+const S={total:136e6,need:0,sug:100e6,dana:100e6,bln:1e6,gaji:10e6,peng:6e6,dar:36e6,q:[1,1,1],prof:1,w:P[1].slice(),mode:"tumbuh",tab:"konsultan",hor:20,wi:{gaji:0,dar:0,nikah:0},
+goals:[{n:"Liburan",t:15e6,y:1,d:10e6,b:500e3},{n:"DP rumah",t:150e6,y:5,d:50e6,b:1e6},{n:"Pensiun",t:1e9,y:20,d:40e6,b:1e6}],
+done:[],xp:0,streak:0,sim:{cash:10e6,q:0,p:1000,h:[1000]},chk:[0,0,0,0,0],log:[]};
+try{const l=localStorage.getItem("pc-log");if(l)S.log=JSON.parse(l)}catch(e){}
+const T=[["konsultan","Konsultan"],["profil","Profil"],["alok","Alokasi dan risiko"],["tujuan","Peta tujuan"],["proy","Proyeksi"],["belajar","Belajar"],["rencana","Rencana dan pelacakan"]];
+function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function nw(w){const s=w.reduce((a,b)=>a+b,0)||1;return w.map(x=>x/s)}
+function st(w,rets){w=nw(w);rets=rets||A.map(a=>a.r);let r=0,v2=0;w.forEach((a,i)=>{r+=a*rets[i]/100;w.forEach((b,j)=>{v2+=a*b*A[i].v*A[j].v/1e4*(i==j?1:.4)})});return{r,v:Math.sqrt(v2)}}
+function mc(w,init,bln,yrs,N,seed){const{r,v}=st(w),R=rng(seed||7),mu=(Math.log(1+r)-v*v/2)/12,sg=v/Math.sqrt(12),out=[];for(let y=0;y<=yrs;y++)out.push([]);
+for(let i=0;i<N;i++){let x=init;out[0].push(init);for(let m=1;m<=yrs*12;m++){const z=Math.sqrt(-2*Math.log(R()+1e-12))*Math.cos(6.2832*R());x=x*Math.exp(mu+sg*z)+bln;if(m%12==0)out[m/12].push(x)}}
+out.forEach(a=>a.sort((a,b)=>a-b));return out}
+const pc=(a,p)=>a[Math.floor(p*(a.length-1))];
+const eff=()=>({d:S.dana-(S.wi.dar?30e6:0)-(S.wi.nikah?50e6:0),b:S.bln*(S.wi.gaji?1.2:1)});
+const mix=y=>P[y<=2?0:y<=7?Math.min(S.prof,1):S.prof];
+function fv(d,b,r,y){const m=r/12;return d*Math.pow(1+m,12*y)+(m?b*(Math.pow(1+m,12*y)-1)/m:b*12*y)}
+function nav(){$("#nav").innerHTML=T.map(t=>`<button class="${S.tab==t[0]?"on":""}" onclick="go('${t[0]}')">${t[1]}</button>`).join("")}
+function go(t){S.tab=t;nav();render();scrollTo(0,0)}
+function setMode(m){S.mode=m;S.hor=m=="gesit"?3:20;$("#m-tumbuh").className=m=="tumbuh"?"on":"";$("#m-gesit").className=m=="gesit"?"on":"";render()}
+function render(){$("#view").innerHTML=({konsultan:rKonsultan,profil:rProfil,alok:rAlok,tujuan:rTujuan,proy:rProy,belajar:rBelajar,rencana:rRencana})[S.tab]()+`<p class="disc">Ini simulasi edukatif, bukan nasihat keuangan. Angka imbal hasil hanyalah asumsi yang bisa kamu ubah, bukan janji, dan kinerja masa lalu tidak menjamin masa depan. Untuk membeli produk investasi, gunakan platform yang berizin dan diawasi OJK.</p>`;
+({alok:uAlok,proy:uProy,belajar:uBelajar,tujuan:uTujuan})[S.tab]?.()}
+function num(k,l,step){return`<label>${l}<input type="number" value="${S[k]}" step="${step||1e5}" onchange="S['${k}']=+this.value;render()"></label>`}
+/* KONSULTAN */
+function sync(){const tg=6*S.peng;S.dar=Math.min(S.total,tg);S.sug=Math.max(0,S.total-tg-S.need);S.dana=S.sug}
+function cn(k,l,s){return`<label>${l}<input type="number" min="0" value="${S[k]}" step="${s||1e5}" onchange="S['${k}']=Math.max(0,+this.value);sync();render()"></label>`}
+function genGoals(){const r=x=>Math.round(x/1e5)*1e5,d=S.dana;S.goals=[{n:"Liburan",t:r(d*.15),y:1,d:r(d*.1),b:r(d*.005)},{n:"DP rumah",t:r(d*1.5),y:5,d:r(d*.5),b:r(d*.01)},{n:"Pensiun",t:r(d*10),y:20,d:r(d*.4),b:r(d*.01)}];go("tujuan")}
+function rKonsultan(){const tg=6*S.peng,T=S.total,gap=Math.max(0,tg-T),d=S.dana,w=nw(S.w),sc=Math.max(1,Math.min(10,Math.round(st(S.w).v*100/2.8)));
+const pr=[["Dana darurat (6 bulan pengeluaran)",Math.min(T,tg),"#4fa3a5"],["Kebutuhan 12 bulan ke depan",Math.min(S.need,Math.max(0,T-tg)),"#d9a21b"],["Dana investasi",d,"#0f766e"]];
+const tier=d<=0?`Belum ada dana yang siap diinvestasikan. ${gap>0?"Isi dulu dana darurat, kurang "+rs(gap)+".":"Dana kebutuhan dekat menghabiskan sisanya."}`:d<10e6?"Mulai kecil: pasar uang, reksa dana indeks, dan emas dengan nominal kecil. Tunda saham pilihan, utamakan setoran rutin tiap bulan.":d<100e6?"Fokus membangun pondasi: campuran aset aman dan pertumbuhan, dengan tujuan jangka pendek dan panjang dipisah.":d<1e9?"Dana menengah: sebar ke beberapa instrumen dan penerbit, pisahkan per tujuan, dan jadwalkan rebalancing rutin.":"Dana besar: sebar ke beberapa bank dan penerbit, perhatikan pajak dan biaya, dan pertimbangkan berkonsultasi dengan perencana keuangan berlisensi.";
+const R=d>0?mc(S.w,d,S.bln,10,400,5)[10]:null;
+return`<div class="hero"><h2>Mulai dari uang yang benar-benar kamu punya</h2><p>Masukkan total uangmu, berapa pun jumlahnya. Konsultan menyisihkan dana darurat dan kebutuhan dekat, lalu sisanya menjadi dana investasi yang dipakai di semua tab lain.</p></div>
+<div class="grid"><div class="card"><h2>Data uangmu</h2>${cn("total","Total uang yang kamu punya (Rp)",5e6)}${cn("need","Kebutuhan besar dalam 12 bulan ke depan (Rp)")}${cn("peng","Pengeluaran bulanan (Rp)")}${cn("gaji","Penghasilan bulanan (Rp)")}${cn("bln","Setoran investasi per bulan (Rp)")}<div class="mu" style="margin-top:10px">Profil risiko: <b>${PN[S.prof]}</b></div><button class="b s np" style="margin-top:6px" onclick="go('profil')">Ubah lewat kuis risiko</button></div>
+<div class="card"><h2>Hasil konsultasi</h2><div class="mu">Dari ${rs(T)} yang kamu punya, dana yang siap diinvestasikan:</div><div class="big" style="color:var(--g)">${rs(d)}</div>
+<div class="stack" style="margin:8px 0">${pr.map(p=>`<i style="width:${T?p[1]/T*100:0}%;background:${p[2]}"></i>`).join("")}</div>
+<table>${pr.map(p=>`<tr><td><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${p[2]}"></i> ${p[0]}</td><td style="text-align:right"><b>${rs(p[1])}</b></td></tr>`).join("")}</table>
+${gap>0?`<div class="warn">Dana darurat belum penuh, kurang ${rs(gap)}.</div>`:`<div class="ok">Dana darurat sudah tercukupi.</div>`}<div class="mu" style="margin-top:8px">${tier}</div></div></div>
+${d>0?`<div class="card"><h2>Rekomendasi untuk ${rs(d)} (${PN[S.prof]})</h2><div class="grid"><div><table>${A.map((a,i)=>`<tr><td><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${a.c}"></i> ${a.n}</td><td style="text-align:right"><b>${rs(d*w[i])}</b> <span class="mu">${Math.round(w[i]*100)}%</span></td></tr>`).join("")}</table></div>
+<div><div class="mu">Skor risiko</div><div class="big">${sc}/10</div><div class="mu" style="margin-top:8px">Proyeksi 10 tahun dengan setoran ${rs(S.bln)}/bulan</div><div><b>${rs(pc(R,.1))}</b> sampai <b>${rs(pc(R,.9))}</b>, realistis <b style="color:var(--g)">${rs(pc(R,.5))}</b></div></div></div></div>`:""}
+<div class="card np"><h2>Lanjutkan dengan dana ini</h2><p class="mu">Angka ${rs(d)} otomatis dipakai di semua tab. Ubah data di atas kapan saja dan semuanya ikut menyesuaikan.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="b" onclick="go('alok')">Lihat alokasi dan risiko</button><button class="b" onclick="genGoals()">Susun tujuan otomatis</button><button class="b s" onclick="go('proy')">Lihat proyeksi</button><button class="b s" onclick="go('rencana')">Lihat rencana aksi</button></div></div>`}
+/* PROFIL */
+function rProfil(){const qs=[["Portofoliomu turun 20% dalam sebulan. Apa yang kamu lakukan?",["Jual semua","Tahan saja","Tambah beli"]],["Apa prioritas uang ini?",["Aman, jangan sampai rugi","Seimbang","Tumbuh sebesar mungkin"]],["Berapa lama uang ini bisa tidak disentuh?",["Kurang dari 2 tahun","2 sampai 7 tahun","Lebih dari 7 tahun"]]];
+const ideal=6*S.peng,e=eff();
+return`<div class="hero"><h2>Punya uang ${rs(S.dana)}? Kita petakan dulu ke mana perginya.</h2><p>Isi data dirimu, lihat rekomendasi alokasi, risikonya, dan peluang tujuanmu tercapai. Pilih jalur Tumbuh atau Gesit di atas untuk mengubah fokus tampilan.</p></div>
+<div class="grid"><div class="card"><h2>Data keuangan</h2>${num("dana","Dana yang diinvestasikan (Rp, dari Konsultan, bisa diubah)",5e6)}${num("bln","Setoran bulanan tambahan (Rp)")}${num("gaji","Penghasilan bulanan (Rp)")}${num("peng","Pengeluaran bulanan termasuk cicilan (Rp)")}${num("dar","Dana darurat yang sudah ada (Rp)")}
+${S.dar>=ideal?`<div class="ok">Dana daruratmu cukup (ideal 6 bulan: ${rs(ideal)}).</div>`:`<div class="warn">Dana darurat ideal ${rs(ideal)}, kamu baru punya ${rs(S.dar)}. Isi dulu sebelum mengambil aset berisiko.</div>`}
+<div class="mu">Sisa tiap bulan: ${rs(S.gaji-S.peng)} (${Math.round((S.gaji-S.peng)/S.gaji*100)||0}% dari penghasilan).</div></div>
+<div class="card q"><h2>Kuis profil risiko</h2>${qs.map((q,i)=>`<h3>${q[0]}</h3>`+q[1].map((o,j)=>`<label><input type="radio" name="q${i}" ${S.q[i]==j?"checked":""} onchange="quiz(${i},${j})">${o}</label>`).join("")).join("")}
+<div class="big" style="margin-top:12px">${PN[S.prof]}</div><div class="mu">Atur manual:</div><div class="seg" style="margin-top:6px">${PN.map((n,i)=>`<button class="${S.prof==i?"on":""}" onclick="S.prof=${i};S.w=P[${i}].slice();render()">${n}</button>`).join("")}</div></div>
+<div class="card"><h2>Mode “bagaimana kalau”</h2><p class="mu">Uji rencanamu terhadap kejadian hidup. Hasilnya dipakai di tab Proyeksi.</p>
+${[["gaji","Gaji naik, setoran bulanan naik 20%"],["dar","Ada pengeluaran darurat Rp30 jt"],["nikah","Menikah, dana terpakai Rp50 jt"]].map(a=>`<label style="font-weight:400;display:flex;gap:8px"><input type="checkbox" ${S.wi[a[0]]?"checked":""} onchange="S.wi['${a[0]}']=this.checked?1:0;render()">${a[1]}</label>`).join("")}
+<div class="mu" style="margin-top:8px">Dana efektif: <b>${rs(e.d)}</b>, setoran: <b>${rs(e.b)}</b>/bulan</div></div></div>`}
+function quiz(i,j){S.q[i]=j;const s=S.q.reduce((a,b)=>a+b,0);S.prof=s<=2?0:s<=4?1:2;S.w=P[S.prof].slice();render()}
+/* ALOKASI */
+function rAlok(){return`<div class="card"><h2>Alokasi dana ${rs(S.dana)}</h2><p class="mu">Geser porsi atau ubah asumsi imbal hasil. Rekomendasi awal mengikuti profil ${PN[S.prof]}. Jalur: <span class="pill t">Tumbuh</span> untuk jangka panjang, <span class="pill k">Gesit</span> untuk jangka pendek.</p>
+<div class="wrap"><table><tr><th>Instrumen</th><th>Jalur</th><th style="min-width:150px">Porsi</th><th>Imbal hasil/th (%)</th><th>Fluktuasi</th><th>Likuiditas</th></tr>
+${A.map((a,i)=>`<tr style="${(S.mode=="gesit")==!!a.g?"":"opacity:.55"}"><td><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${a.c}"></i> ${a.n}</td><td><span class="pill ${a.g?"k":"t"}">${a.g?"Gesit":"Tumbuh"}</span></td><td><input type="range" min="0" max="100" value="${S.w[i]}" oninput="S.w[${i}]=+this.value;document.getElementById('pw${i}').textContent=this.value+'%';uAlok()"> <b id="pw${i}">${S.w[i]}%</b></td><td><input type="number" style="width:70px" value="${a.r}" step="0.5" onchange="A[${i}].r=+this.value;uAlok()"></td><td>±${a.v}%</td><td>${a.j}</td></tr>`).join("")}</table></div>
+<div style="margin-top:10px" class="np"><button class="b s" onclick="S.w=P[0].slice();render()">Konservatif</button> <button class="b s" onclick="S.w=P[1].slice();render()">Moderat</button> <button class="b s" onclick="S.w=P[2].slice();render()">Agresif</button></div></div><div id="ra"></div>`}
+function uAlok(){const w=nw(S.w),{r,v}=st(S.w),sc=Math.max(1,Math.min(10,Math.round(v*100/2.8))),tg=A.reduce((s,a,i)=>s+(a.g?0:w[i]),0),tot=S.w.reduce((a,b)=>a+b,0);
+const worst=S.dana*(1+r-1.645*v),mx=Math.max(...w);
+const why=["Dana siaga yang mudah dicairkan dan hampir tanpa fluktuasi.","Imbal hasil tetap, menstabilkan portofolio.","Lindung nilai saat inflasi atau krisis.","Mesin pertumbuhan jangka panjang dengan fluktuasi besar.","Potensi tertinggi, siap rugi, porsi kecil saja."];
+const cmp=P.map((p,i)=>{const s=st(p),m=mc(p,S.dana,0,10,400,3)[10];return`<tr><td>${PN[i]}</td><td>${(s.r*100).toFixed(1)}%</td><td>±${(s.v*100).toFixed(1)}%</td><td>${rs(pc(m,.1))}</td><td>${rs(pc(m,.5))}</td><td>${rs(pc(m,.9))}</td></tr>`}).join("");
+$("#ra").innerHTML=`<div class="grid"><div class="card"><h2>Rincian nominal</h2><div class="stack">${A.map((a,i)=>`<i style="width:${w[i]*100}%;background:${a.c}"></i>`).join("")}</div><table style="margin-top:8px">${A.map((a,i)=>`<tr><td>${a.n}<div class="mu">${why[i]}</div></td><td style="text-align:right"><b>${rs(S.dana*w[i])}</b><div class="mu">${Math.round(w[i]*100)}%</div></td></tr>`).join("")}</table>
+<div class="mu">Jalur Tumbuh ${Math.round(tg*100)}% | Jalur Gesit ${Math.round((1-tg)*100)}%</div>${Math.round(tot)!=100?`<div class="warn">Total porsi ${tot}%, dihitung ulang proporsional ke 100%.</div>`:""}</div>
+<div class="card"><h2>Analisis risiko</h2><div class="big">${sc}/10</div><div class="mu">Skor risiko (${sc<=3?"rendah":sc<=6?"menengah":"tinggi"}). Perkiraan imbal hasil ${(r*100).toFixed(1)}%/tahun, fluktuasi ±${(v*100).toFixed(1)}%.</div>
+<div class="warn" style="background:var(--bg);color:var(--tx)">Skenario buruk 1 tahun (peluang 5%): ${rs(S.dana)} bisa jadi sekitar <b>${rs(worst)}</b>.</div>
+<div class="mu">Imbal hasil riil (setelah inflasi 3,5%): <b>${((r-.035)*100).toFixed(1)}%</b> ${r<.035?"(daya beli tergerus)":""}</div>
+${mx>.4?`<div class="warn">Terlalu menumpuk di satu instrumen (${Math.round(mx*100)}%). Pertimbangkan diversifikasi.</div>`:`<div class="ok">Diversifikasi cukup baik.</div>`}
+<h3>Stress test</h3>${Object.entries(SHOCK).map(([k,s])=>{const l=w.reduce((a,x,i)=>a+x*s[i],0);return`<div style="display:flex;justify-content:space-between"><span>${k}</span><b style="color:${l<0?"var(--r)":"var(--g)"}">${(l).toFixed(1)}% (${rs(S.dana*l/100)})</b></div>`}).join("")}</div></div>
+<div class="card"><h2>Bandingkan 3 skenario (10 tahun, tanpa setoran)</h2><div class="wrap"><table><tr><th>Profil</th><th>Return</th><th>Fluktuasi</th><th>Pesimis</th><th>Realistis</th><th>Optimis</th></tr>${cmp}</table></div></div>`}
+/* TUJUAN */
+function rTujuan(){const used=S.goals.reduce((a,g)=>a+g.d,0);return`<div class="card"><h2>Peta tujuan hidup</h2><p class="mu">Pecah dana ke beberapa tujuan. Tiap tujuan otomatis mendapat campuran aset sesuai jangkanya: ${"≤2 tahun masuk jalur Gesit, selebihnya Tumbuh"}.</p>
+<div class="${used>S.dana?"warn":"mu"}">Dana teralokasi ${rs(used)} dari ${rs(S.dana)}</div>
+<div class="wrap"><table><tr><th>Tujuan</th><th>Target (Rp)</th><th>Tahun</th><th>Dana awal</th><th>Setoran/bln</th><th class="np"></th></tr>${S.goals.map((g,i)=>`<tr><td><input style="width:100px;padding:7px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)" value="${g.n}" onchange="S.goals[${i}].n=this.value;render()"></td>${[["t",1e6],["y",1],["d",1e6],["b",1e5]].map(f=>`<td><input type="number" style="width:${f[0]=="y"?60:105}px;padding:7px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)" value="${g[f[0]]}" step="${f[1]}" onchange="S.goals[${i}].${f[0]}=+this.value;render()"></td>`).join("")}<td class="np"><button class="b s" onclick="S.goals.splice(${i},1);render()">Hapus</button></td></tr>`).join("")}</table></div>
+<button class="b s np" style="margin-top:8px" onclick="S.goals.push({n:'Tujuan baru',t:50e6,y:3,d:10e6,b:500e3});render()">Tambah tujuan</button></div><div id="rg"></div>`}
+function uTujuan(){$("#rg").innerHTML=S.goals.slice().sort((a,b)=>a.y-b.y).map(g=>{const w=mix(g.y),f=mc(w,g.d,g.b,Math.max(1,g.y),600,11)[Math.max(1,g.y)],p=f.filter(x=>x>=g.t).length/f.length;let tip="";
+if(p<.7){for(let x=2.5e5;x<=1e7;x+=2.5e5){const q=mc(w,g.d,g.b+x,Math.max(1,g.y),400,11)[Math.max(1,g.y)];if(q.filter(z=>z>=g.t).length/q.length>=.75){tip=`Tambah setoran ${rs(x)}/bulan untuk menaikkan peluang ke sekitar 75%.`;break}}if(!tip)tip="Pertimbangkan memperpanjang jangka waktu atau menurunkan target."}
+const prog=Math.min(100,g.d/g.t*100);return`<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><h2>${g.n}: ${rs(g.t)} dalam ${g.y} tahun</h2><span class="pill ${g.y<=2?"k":"t"}">${g.y<=2?"Gesit":"Tumbuh"} | ${w==P[0]?"Konservatif":w==P[1]?"Moderat":"Agresif"}</span></div>
+<div class="grid"><div><div class="big" style="color:${p>=.7?"var(--g)":p>=.4?"var(--o)":"var(--r)"}">${Math.round(p*100)}%</div><div class="mu">peluang tercapai</div><div class="bar" style="margin-top:6px"><i style="width:${p*100}%"></i></div></div>
+<div class="mu">Dana awal sudah ${prog.toFixed(0)}% dari target.<br>Hasil realistis: <b>${rs(pc(f,.5))}</b><br>Rentang 80%: ${rs(pc(f,.1))} sampai ${rs(pc(f,.9))}<br>${tip?`<b style="color:var(--o)">${tip}</b>`:`<b style="color:var(--g)">Rencana ini sudah di jalur.</b>`}</div></div></div>`}).join("")||`<div class="card mu">Tambahkan tujuan pertamamu.</div>`}
+/* PROYEKSI */
+function rProy(){return`<div class="card"><h2>Proyeksi ${PN[S.prof]}${Math.round(S.w.reduce((a,b)=>a+b,0))==100?"":" (alokasi kustom)"}</h2><p class="mu">Simulasi 1.000 kemungkinan masa depan (Monte Carlo). Mode ${S.mode=="gesit"?"Gesit: fokus horizon pendek":"Tumbuh: fokus horizon panjang"}.</p>
+<label>Horizon<select onchange="S.hor=+this.value;render()">${[1,3,5,10,20].map(y=>`<option value="${y}" ${S.hor==y?"selected":""}>${y} tahun</option>`).join("")}</select></label><div id="rp"></div></div>`}
+function uProy(){const e=eff(),y=S.hor,R=mc(S.w,e.d,e.b,y,1000,5),W=640,H=260,m=52,mx=Math.max(pc(R[y],.9),fv(e.d,e.b,.045,y))*1.05,X=i=>m+(W-m-12)*i/y,Y=v=>H-26-(H-44)*v/mx;
+const L=p=>R.map((a,i)=>[X(i),Y(pc(a,p))]),pt=a=>a.map(p=>p[0].toFixed(1)+","+p[1].toFixed(1)).join(" "),hi=L(.9),lo=L(.1).reverse(),md=L(.5);
+const sv=Array.from({length:y+1},(_,i)=>[X(i),Y(fv(e.d,e.b,.005,i))]);
+const f=R[y],tab=fv(e.d,e.b,.005,y),infl=Math.pow(1.035,y);
+$("#rp").innerHTML=`${S.wi.gaji||S.wi.dar||S.wi.nikah?`<div class="warn">Mode “bagaimana kalau” aktif: dana ${rs(e.d)}, setoran ${rs(e.b)}/bulan.</div>`:""}
+<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Grafik proyeksi"><polygon points="${pt(hi)} ${pt(lo)}" style="fill:var(--g);opacity:.18"/><polyline points="${pt(md)}" style="fill:none;stroke:var(--g);stroke-width:3"/><polyline points="${pt(sv)}" style="fill:none;stroke:var(--o);stroke-width:2;stroke-dasharray:5 4"/>
+${[0,.5,1].map(k=>`<text x="4" y="${Y(mx/1.05*k)+4}" font-size="11" style="fill:var(--mu)">${rs(mx/1.05*k)}</text>`).join("")}${[0,.5,1].map(k=>`<text x="${X(y*k)}" y="${H-6}" font-size="11" text-anchor="middle" style="fill:var(--mu)">${Math.round(y*k)} th</text>`).join("")}</svg>
+<div class="mu">Hijau: rentang 80% dan median. Oranye putus-putus: uang di tabungan (0,5%/tahun).</div>
+<div class="grid" style="margin-top:12px"><div><div class="mu">Pesimis</div><div class="big">${rs(pc(f,.1))}</div></div><div><div class="mu">Realistis</div><div class="big" style="color:var(--g)">${rs(pc(f,.5))}</div></div><div><div class="mu">Optimis</div><div class="big">${rs(pc(f,.9))}</div></div></div>
+<p>Ada <b>80% peluang</b> uangmu antara ${rs(pc(f,.1))} dan ${rs(pc(f,.9))} dalam ${y} tahun. Dibanding tabungan (${rs(tab)}), selisih median <b>${rs(pc(f,.5)-tab)}</b>. Setelah inflasi, hasil realistis setara ${rs(pc(f,.5)/infl)} uang hari ini.</p>`}
+/* BELAJAR */
+const LV=[["Dasar: nilai waktu uang","Uang hari ini lebih berharga dari uang besok karena inflasi."],["Bunga majemuk","Bunga yang berbunga: kunci kekayaan jangka panjang."],["Risiko dan imbal hasil","Makin tinggi potensi untung, makin besar potensi rugi."],["Diversifikasi dan alokasi","Jangan taruh semua telur di satu keranjang."],["Disiplin: DCA dan rebalancing","Beli bertahap dan atur ulang porsi berkala."]];
+function rBelajar(){const lvl=Math.floor(S.done.length/1);return`<div class="grid"><div class="card"><h2>Jalur belajar</h2><div class="mu">XP ${S.xp} | Streak ${S.streak} hari ${S.done.length==5?"| Lencana: Investor Sabar":S.done.length>=2?"| Lencana: Pemula Tangguh":""}</div><div class="bar" style="margin:8px 0"><i style="width:${S.done.length*20}%"></i></div>
+${LV.map((l,i)=>`<div class="lv"><div style="flex:1"><b>Level ${i+1}: ${l[0]}</b><div class="mu">${l[1]}</div></div>${S.done.includes(i)?`<span class="pill t">Selesai</span>`:`<button class="b" onclick="S.done.push(${i});S.xp+=20;render()">Tandai selesai</button>`}</div>`).join("")}<button class="b s" style="margin-top:10px" onclick="S.streak++;S.xp+=5;render()">Check-in belajar hari ini</button></div>
+<div class="card"><h2>Kalkulator bunga majemuk</h2><div id="kc"></div></div></div>
+<div class="card"><h2>Simulator uang virtual</h2><p class="mu">Latihan trading jangka pendek dengan uang virtual Rp10 juta, tanpa risiko nyata.</p><div id="sm"></div></div>
+<div class="card"><h2>Komunitas dan kelas</h2><p class="mu">Di versi lengkap: kelas mingguan dari praktisi dan forum tanya jawab antar pengguna.</p></div>`}
+const K={a:10e6,b:1e6,r:8,y:20};
+function uBelajar(){kc();sm()}
+function kc(){const f=(k,l,mn,mx,s)=>`<label>${l}: <b id="k${k}">${K[k]}</b><input type="range" min="${mn}" max="${mx}" step="${s}" value="${K[k]}" oninput="K['${k}']=+this.value;document.getElementById('k${k}').textContent=this.value;kr()"></label>`;
+$("#kc").innerHTML=f("a","Modal awal (Rp)",0,2e8,1e6)+f("b","Setoran/bulan (Rp)",0,1e7,1e5)+f("r","Imbal hasil (%/th)",1,20,.5)+f("y","Lama (tahun)",1,40,1)+`<div id="kr"></div>`;kr()}
+function kr(){const t=fv(K.a,K.b,K.r/100,K.y),s=fv(K.a,K.b,.005,K.y),m=K.a+K.b*12*K.y;$("#kr").innerHTML=`<div class="big" style="color:var(--g)">${rs(t)}</div><div class="mu">Uang yang kamu setor ${rs(m)}, bunga majemuk ${rs(t-m)}. Di tabungan: ${rs(s)}.</div><div class="bar" style="margin-top:6px"><i style="width:${Math.min(100,m/t*100)}%;background:var(--o)"></i></div><div class="mu">Oranye: porsi setoranmu, sisanya hasil bunga.</div>`}
+function sm(){const s=S.sim,val=s.cash+s.q*s.p,h=s.h,mn=Math.min(...h),mx=Math.max(...h),pts=h.map((p,i)=>(i*300/Math.max(1,h.length-1)).toFixed(0)+","+(70-(p-mn)/((mx-mn)||1)*60).toFixed(0)).join(" ");
+$("#sm").innerHTML=`<svg viewBox="0 0 300 80" width="300"><polyline points="${pts}" style="fill:none;stroke:var(--g);stroke-width:2"/></svg><div>Harga saham virtual: <b>${rp(s.p)}</b> | Kas: ${rs(s.cash)} | Lembar: ${s.q} | Nilai total: <b style="color:${val>=10e6?"var(--g)":"var(--r)"}">${rs(val)}</b> (${((val/10e6-1)*100).toFixed(1)}%)</div><div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap"><button class="b" onclick="tr('b')">Beli dengan 25% kas</button><button class="b s" onclick="tr('s')">Jual semua</button><button class="b s" onclick="tr('n')">Hari berikutnya</button><button class="b s" onclick="S.sim={cash:10e6,q:0,p:1000,h:[1000]};sm()">Ulang</button></div>`}
+function tr(a){const s=S.sim;if(a=="b"){const n=Math.floor(s.cash*.25/s.p);s.q+=n;s.cash-=n*s.p}else if(a=="s"){s.cash+=s.q*s.p;s.q=0}else{s.p=Math.max(100,Math.round(s.p*Math.exp((Math.random()-.5)*.08)));s.h.push(s.p)}sm()}
+/* RENCANA */
+function rRencana(){const w=nw(S.w),risky=w[3]+w[4],d=new Date(),rb=new Date(d.getFullYear(),d.getMonth()+6,d.getDate()),fm=x=>x.toLocaleDateString("id-ID",{month:"long",year:"numeric"});
+const C=["Siapkan dana darurat minimal 6 bulan pengeluaran","Buka rekening di platform berizin OJK (bank, sekuritas, agen reksa dana)","Beli aset aman dulu: pasar uang, SBN, emas","Masukkan aset berisiko bertahap (DCA), jangan sekaligus","Catat investasi dan atur pengingat rebalancing"];
+const base=S.log[0];
+return`<div class="grid"><div class="card"><h2>Checklist langkah</h2>${C.map((c,i)=>`<label style="font-weight:400;display:flex;gap:8px"><input type="checkbox" ${S.chk[i]?"checked":""} onchange="S.chk[${i}]=this.checked?1:0">${c}</label>`).join("")}</div>
+<div class="card"><h2>Masuk bertahap (DCA)</h2><p class="mu">Aset berisiko ${rs(S.dana*risky)} dipecah 6 kali; aset aman langsung dibeli ${rs(S.dana*(1-risky))}.</p><table>${[0,1,2,3,4,5].map(i=>`<tr><td>${fm(new Date(d.getFullYear(),d.getMonth()+i,d.getDate()))}</td><td style="text-align:right">${rs(S.dana*risky/6)}</td></tr>`).join("")}</table><div class="mu" style="margin-top:8px">Pengingat rebalancing: ${fm(rb)}, lalu tiap 6 sampai 12 bulan.</div></div></div>
+<div class="card"><h2>Pelacakan</h2><p class="mu">Catat nilai investasimu dan bandingkan dengan proyeksi realistis.</p><div style="display:flex;gap:8px"><input id="lv" type="number" placeholder="Nilai portofolio saat ini (Rp)" style="flex:1;padding:9px;border:1px solid var(--bd);border-radius:9px;background:var(--bg);color:var(--tx)"><button class="b" onclick="logv()">Catat</button></div>
+${S.log.length?`<table style="margin-top:8px">${S.log.slice(-6).map(l=>`<tr><td>${l.d}</td><td style="text-align:right">${rs(l.v)}</td><td style="text-align:right;color:${l.v>=S.log[0].v?"var(--g)":"var(--r)"}">${((l.v/S.log[0].v-1)*100).toFixed(1)}%</td></tr>`).join("")}</table>`:`<div class="mu" style="margin-top:8px">Belum ada catatan.</div>`}
+${base?`<div class="mu" style="margin-top:6px">Proyeksi realistis 1 tahun dari catatan pertama: ${rs(base.v*(1+st(S.w).r))}</div>`:""}</div>
+<div class="card np"><h2>Simpan rencana</h2><button class="b" onclick="window.print()">Cetak atau simpan PDF</button> <span class="mu">Bawa ringkasan ini untuk diskusi dengan perencana keuangan.</span></div>`}
+function logv(){const v=+$("#lv").value;if(!v)return;S.log.push({d:new Date().toLocaleDateString("id-ID"),v});try{localStorage.setItem("pc-log",JSON.stringify(S.log))}catch(e){}render()}
+nav();render();
+</script></body></html>
